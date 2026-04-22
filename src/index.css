@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-charcoal: #121212;
+  --color-brand-gold: #c5a059;
+  --color-brand-silver: #d4d4d8;
+  --color-brand-zinc-900: #18181b;
+  --color-brand-zinc-800: #27272a;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-charcoal text-zinc-100 font-sans antialiased selection:bg-brand-gold/30 selection:text-white overflow-x-hidden;
+  }
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.glass-zinc {
+  @apply bg-brand-zinc-900/80 backdrop-blur-md border border-white/10;
+}
+
+.gold-gradient-text {
+  @apply bg-gradient-to-br from-[#e6c98d] via-[#c5a059] to-[#8a6e3d] bg-clip-text text-transparent;
+}
+
+.award-glow {
+  box-shadow: 0 0 30px rgba(197, 160, 89, 0.15);
+}
+
+.nav-link-active {
+  @apply text-brand-gold relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-brand-gold;
+}
